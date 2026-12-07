@@ -1,0 +1,10 @@
+== 20:09:08 bilstm v2-random --seeds 13,21,42,87,100
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+  data negatives                    model        f1       auc    n
+0   BanJachai-26    random       SigLIP-2 zero-shot  0.615268  0.685035  374
+1   BanJachai-26    random  SigLIP-2 + linear probe  0.333333  0.670422  374
+2   BanJachai-26      hard       SigLIP-2 zero-shot  0.533425  0.561240  374
+3   BanJachai-26      hard  SigLIP-2 + linear probe  0.333333  0.586033  374
+4   v2    random       SigLIP-2 zero-shot  0.641414  0.727951  302
+
+[exited with code 0]

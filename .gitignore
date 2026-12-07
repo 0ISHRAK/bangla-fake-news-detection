@@ -1,0 +1,27 @@
+# environment and caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+logs/
+
+# third-party or duplicate data (BanFakeNews-2.0 is on Hugging Face: hrshihab/BanFakeNews-2.0)
+data/external/
+banfakenews_colab/
+*.zip
+
+# not for public release
+Background_Study/
+Review/
+Publish_Paper_BLP/
+RESEARCH_PROMPT.md
+Resorce/*
+!Resorce/Fake_News_Detection_Bangla_Proposal.pdf
+
+# paper stays private for now; keep experiment results and the data audit
+Publish_Paper/*
+!Publish_Paper/results/
+!Publish_Paper/notes/
+Publish_Paper/notes/*
+!Publish_Paper/notes/data_audit_and_fix_plan.md

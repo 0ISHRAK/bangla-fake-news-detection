@@ -1,0 +1,52 @@
+{
+  "fake_raw": 2291,
+  "fake_with_claim": 1820,
+  "fake_extraction_methods": {
+    "said": 211,
+    "quote": 1175,
+    "claim_clause": 434
+  },
+  "real_pool": 9239,
+  "real_pool_by_source": {
+    "prothomalo": 7868,
+    "dailystar_bangla": 1371
+  },
+  "pairs": 1820,
+  "rejected_near_copy_candidates": 62,
+  "pair_similarity_mean": 0.1050174750962324,
+  "dropped_no_image_or_duplicate": 1134,
+  "final_items": 2506,
+  "final_by_label_source": {
+    "Fake|dismislab": 272,
+    "Fake|rumorscanner": 981,
+    "Real|dailystar_bangla": 235,
+    "Real|prothomalo": 1018
+  },
+  "split_random": {
+    "train": 1756,
+    "val": 376,
+    "test": 374
+  },
+  "split_temporal": {
+    "train": 1660,
+    "test": 846
+  },
+  "fact_checker_pairs": {
+    "rumorscanner": 981,
+    "dismislab": 272
+  },
+  "date_range": {
+    "Fake": [
+      "2026-06-01",
+      "2026-11-30"
+    ],
+    "Real": [
+      "2026-06-01",
+      "2026-11-30"
+    ]
+  },
+  "claim_words_mean": {
+    "Fake": 13.664804469273744,
+    "Real": 16.421388667198723
+  }
+}

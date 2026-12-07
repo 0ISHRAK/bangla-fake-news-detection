@@ -1,0 +1,17 @@
+held-out rumorscanner+dhakapost confusion [rows true fake,real]:
+ [[  5 817]
+ [  0 238]]
+train composition: {'bbc_bangla': 12, 'dailystar_bangla': 308, 'dismislab': 178, 'prothomalo': 442}
+
+fake raw records: 1080, with a quoted claim (>=15 chars): 648 (60%)
+raw keys: ['id', 'raw_title', 'raw_claim_text', 'raw_evidence_text', 'image_url', 'image_path', 'label', 'label_name', 'source', 'date', 'url']
+
+random split  claim F1 = 0.953  -> masked = 0.947
+
+held-out source pairs: macro-F1 and unseen fakes called real, unweighted vs balanced class weights
+dismislab+dhakapost | train fake/real 822/762 | unweighted: F1 0.963, 5/178 | balanced: F1 0.966, 5/178
+dismislab+prothomalo | train fake/real 822/558 | unweighted: F1 0.794, 0/178 | balanced: F1 0.932, 2/178
+dismislab+dailystar_bangla | train fake/real 822/692 | unweighted: F1 0.941, 4/178 | balanced: F1 0.969, 5/178
+rumorscanner+dhakapost | train fake/real 178/762 | unweighted: F1 0.190, 817/822 | balanced: F1 0.395, 640/822
+rumorscanner+prothomalo | train fake/real 178/558 | unweighted: F1 0.272, 812/822 | balanced: F1 0.515, 593/822
+rumorscanner+dailystar_bangla | train fake/real 178/692 | unweighted: F1 0.221, 817/822 | balanced: F1 0.425, 641/822

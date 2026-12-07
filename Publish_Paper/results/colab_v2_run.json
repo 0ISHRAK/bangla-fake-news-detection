@@ -1,0 +1,9 @@
+{
+ "_source": "banfakenews_colab/banfakenews_colab-Result.pdf (notebooks/With outport_banfakenews_colab.ipynb), Colab Tesla T4, run 2026-12-01, single seed 42, naive v2 split (data/processed: 1,400/300/300)",
+ "tfidf_lr_claim":            {"acc": 0.9533, "f1": 0.9533},
+ "banglabert_claim":          {"acc": 0.9833, "f1": 0.9833, "per_source_acc": {"bbc_bangla": 0.5, "dailystar_bangla": 1.0, "dhakapost": 1.0, "dismislab": 0.9615, "prothomalo": 0.9851, "rumorscanner": 0.9837}},
+ "banglabert_evidence_nli":   {"acc": 0.9933, "f1": 0.9933},
+ "banglabert_nli_unseen_dismislab_dhakapost": {"acc": 0.9760, "f1": 0.9753, "n": 416},
+ "siglip2_zeroshot_clean_ooc": {"acc": 0.6523, "f1": 0.6495, "auc": 0.7279},
+ "siglip2_finetuned_clean_ooc": {"acc": 0.7219, "f1": 0.7215, "auc": 0.8127}
+}

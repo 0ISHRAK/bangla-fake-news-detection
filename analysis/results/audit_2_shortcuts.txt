@@ -1,0 +1,34 @@
+=== Macro-F1 of TF-IDF+LR using only ... (test set)
+  headline   0.927
+  text       0.950
+  evidence   0.980
+  claim      0.953
+  first 3 words of evidence  0.953
+  last word of headline      0.818
+  8 style numbers (no words) 0.687
+  1-line rule: has ভিডিও/ফেসবুক/ছবি/দাবি => fake   0.856
+  1-line rule on evidence (জানা যায়/অনুসন্ধান/প্রচারিত/প্রকৃতপক্ষে) 0.903
+
+6-way SOURCE prediction from claim text: acc=0.710
+top FAKE cues: একটি, ভিডিও, একটি ভিডিও, দৃশ্য, ছবি, এআই, দেখা, যায়, পুরোনো, ভিডিওটি, করে, দেখা যায়, গত, ছড়িয়ে, আওয়ামী, লীগের, দাবি, একটি করে, ঘটনার, এরই
+top REAL cues: দুর্বৃত্তরা, ২০২৬, হয়ে, এলাকায়, জন্য, নতুন, তিনি, জানিয়েছেন, আর, প্রেসিডেন্ট, বৃহস্পতিবার, সঙ্গে, শুরু, শেষ, বছর, শুক্রবার, শনিবার, আজ, এ, তাঁর
+
+=== Leave-sources-out (TF-IDF claim) train on rest, test on held-out fake src + real src
+  held-out dismislab+dhakapost: 0.963  (n=416)
+  held-out dismislab+prothomalo: 0.794  (n=620)
+  held-out dismislab+dailystar_bangla: 0.941  (n=486)
+  held-out rumorscanner+dhakapost: 0.190  (n=1060)
+  held-out rumorscanner+prothomalo: 0.272  (n=1264)
+  held-out rumorscanner+dailystar_bangla: 0.221  (n=1130)
+
+Test items with near-duplicate in train (cos>0.8): 1, >0.9: 0
+Test evidence near-dup in train (cos>0.8): 10
+
+image size by label:
+label        0       1
+w mean  1005.0  1007.0
+  50%   1024.0  1200.0
+h mean   838.0   617.0
+  50%    827.0   675.0
+broken images: 0  duplicate image files: 20  dup across splits: 12
+Fake/real from image WIDTH/HEIGHT only (RF): F1=0.970
